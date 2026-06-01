@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sree Vishnu Homestay - Your peaceful home away from home in Tirupati. Rated 4.9★ by families. Safe, clean, fully-furnished AC rooms near bus stand. Book directly and save!">
+    <meta name="keywords" content="Tirupati homestay, Tirupati rooms, budget stay Tirupati, family homestay Tirupati, near bus stand Tirupati, Sree Vishnu Homestay">
+    <meta name="author" content="Sree Vishnu Homestay">
+    <meta property="og:title" content="Sree Vishnu Homestay | Tirupati">
+    <meta property="og:description" content="Rated 4.9★ — Safe, clean, AC rooms for families & pilgrims. Minutes from bus stand.">
+    <meta property="og:type" content="website">
+    <title>Sree Vishnu Homestay | Peaceful Home Away From Home in Tirupati</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- ========== STICKY HEADER ========== -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#" class="logo" id="logo">
+                <span class="logo-icon">🏠</span>
+                <div class="logo-text">
+                    <span class="logo-name">Sree Vishnu</span>
+                    <span class="logo-sub">HOMESTAY</span>
+                </div>
+            </a>
+
+            <nav class="nav-desktop" id="nav-desktop">
+                <a href="#amenities" class="nav-link">Amenities</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#location" class="nav-link">Location</a>
+            </nav>
+
+            <a href="#booking" class="btn-primary header-cta" id="header-book-btn">Book Now</a>
+
+            <button class="hamburger" id="hamburger" aria-label="Open menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+
+        <!-- Mobile Nav Overlay -->
+        <div class="mobile-nav-overlay" id="mobile-nav">
+            <button class="mobile-nav-close" id="mobile-nav-close" aria-label="Close menu">&times;</button>
+            <nav class="mobile-nav-links">
+                <a href="#amenities" class="mobile-nav-link">Amenities</a>
+                <a href="#gallery" class="mobile-nav-link">Gallery</a>
+                <a href="#pricing" class="mobile-nav-link">Pricing</a>
+                <a href="#reviews" class="mobile-nav-link">Reviews</a>
+                <a href="#location" class="mobile-nav-link">Location</a>
+                <a href="#booking" class="btn-primary mobile-book-btn">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="entrence1.jpg" alt="Sree Vishnu Homestay exterior" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-content container">
+            <div class="hero-badge animate-on-scroll">
+                <span class="hero-badge-star">★</span>
+                <span>Rated 4.9 by 31+ families</span>
+            </div>
+
+            <h1 class="hero-title animate-on-scroll">
+                Your Peaceful Home<br>
+                <span class="hero-title-accent">Away From Home</span><br>
+                in Tirupati
+            </h1>
+
+            <p class="hero-subtitle animate-on-scroll">
+                Safe, clean, fully-furnished AC rooms just minutes from the bus stand. 
+                Perfect for families, pilgrims &amp; tourists.
+            </p>
+
+            <!-- Booking Widget -->
+            <div class="booking-widget animate-on-scroll" id="booking">
+                <div class="booking-widget-inner">
+                    <div class="booking-field">
+                        <label for="checkin">Check-in</label>
+                        <input type="date" id="checkin" class="booking-input">
+                    </div>
+                    <div class="booking-divider"></div>
+                    <div class="booking-field">
+                        <label for="checkout">Check-out</label>
+                        <input type="date" id="checkout" class="booking-input">
+                    </div>
+                    <div class="booking-divider"></div>
+                    <div class="booking-field">
+                        <label for="guests">Guests</label>
+                        <div class="guest-counter">
+                            <button class="guest-btn" id="guest-minus" aria-label="Decrease guests">−</button>
+                            <span class="guest-count" id="guest-count">2</span>
+                            <button class="guest-btn" id="guest-plus" aria-label="Increase guests">+</button>
+                        </div>
+                    </div>
+                    <button class="btn-primary booking-cta" id="check-availability-btn">
+                        <span>Check Availability</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <div class="scroll-indicator-mouse">
+                <div class="scroll-indicator-wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+
+    <!-- ========== TRUST BADGES ========== -->
+    <section class="trust-badges" id="trust-badges">
+        <div class="container">
+            <div class="badges-grid">
+                <div class="badge-item animate-on-scroll">
+                    <div class="badge-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <div class="badge-text">
+                        <strong>4.9/5 Google Rating</strong>
+                        <span>31+ Verified Reviews</span>
+                    </div>
+                </div>
+                <div class="badge-item animate-on-scroll">
+                    <div class="badge-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+                    </div>
+                    <div class="badge-text">
+                        <strong>Free Wi-Fi</strong>
+                        <span>Fully Air-Conditioned</span>
+                    </div>
+                </div>
+                <div class="badge-item animate-on-scroll">
+                    <div class="badge-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <div class="badge-text">
+                        <strong>12 PM Check-in</strong>
+                        <span>10 AM Check-out</span>
+                    </div>
+                </div>
+                <div class="badge-item animate-on-scroll">
+                    <div class="badge-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <div class="badge-text">
+                        <strong>Perfect for Families</strong>
+                        <span>Kid-Friendly & Safe</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== AMENITIES SECTION ========== -->
+    <section class="section amenities-section" id="amenities">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">What We Offer</span>
+                <h2 class="section-title">Premium Amenities & Features</h2>
+                <p class="section-subtitle">Everything you need for a comfortable, worry-free stay</p>
+            </div>
+
+            <div class="amenities-grid">
+                <div class="amenity-card animate-on-scroll" id="amenity-ac">
+                    <div class="amenity-icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="10" rx="2"/><path d="M6 17c.7-1 1.3-2 2-2s1.3 1 2 2 1.3 2 2 2 1.3-1 2-2 1.3-2 2-2 1.3 1 2 2"/><line x1="2" y1="9" x2="22" y2="9"/></svg>
+                    </div>
+                    <h3 class="amenity-title">Working AC & Heaters</h3>
+                    <p class="amenity-desc">Powerful air conditioning and water heaters in every room for year-round comfort</p>
+                </div>
+
+                <div class="amenity-card animate-on-scroll" id="amenity-furniture">
+                    <div class="amenity-icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"/><path d="M2 11v5a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v2H6v-2a2 2 0 0 0-4 0Z"/><path d="M4 18v2"/><path d="M20 18v2"/></svg>
+                    </div>
+                    <h3 class="amenity-title">Premium Full Furniture</h3>
+                    <p class="amenity-desc">Tastefully furnished rooms with quality beds, wardrobes, and modern fittings</p>
+                </div>
+
+                <div class="amenity-card animate-on-scroll" id="amenity-host">
+                    <div class="amenity-icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/><path d="M12 14l-2 4h4l-2-4z"/></svg>
+                    </div>
+                    <h3 class="amenity-title">Super Friendly Hosts</h3>
+                    <p class="amenity-desc">Special mention to <strong>Krishnaprasad</strong> — always adjusting and welcoming</p>
+                </div>
+
+                <div class="amenity-card animate-on-scroll" id="amenity-safe">
+                    <div class="amenity-icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                    </div>
+                    <h3 class="amenity-title">Safe & Peaceful Area</h3>
+                    <p class="amenity-desc">Located in Kothapalli — a quiet, safe neighborhood ideal for families</p>
+                </div>
+
+                <div class="amenity-card animate-on-scroll" id="amenity-wifi">
+                    <div class="amenity-icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1"/></svg>
+                    </div>
+                    <h3 class="amenity-title">High-Speed Wi-Fi</h3>
+                    <p class="amenity-desc">Stay connected with complimentary high-speed internet throughout the property</p>
+                </div>
+
+                <div class="amenity-card animate-on-scroll" id="amenity-location">
+                    <div class="amenity-icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <h3 class="amenity-title">Prime Location</h3>
+                    <p class="amenity-desc">Near SRS Residency & Hero Honda Showroom — minutes from bus stand & temple</p>
+                </div>
+
+                <div class="amenity-card animate-on-scroll" id="amenity-kitchen">
+                    <div class="amenity-icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
+                    </div>
+                    <h3 class="amenity-title">Kitchen Access</h3>
+                    <p class="amenity-desc">Well-equipped kitchen available for guests who prefer home-cooked meals</p>
+                </div>
+
+                <div class="amenity-card animate-on-scroll" id="amenity-parking">
+                    <div class="amenity-icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="2"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                    </div>
+                    <h3 class="amenity-title">Parking Available</h3>
+                    <p class="amenity-desc">Convenient parking space for your vehicles right at the property</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== GALLERY SECTION ========== -->
+    <section class="section gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Take a Look</span>
+                <h2 class="section-title">Our Spaces</h2>
+                <p class="section-subtitle">Explore our beautifully maintained rooms and common areas</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-item-large animate-on-scroll" data-caption="Welcoming Entrance">
+                    <img src="entrence.jpg" alt="Homestay entrance" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Welcoming Entrance</span>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll" data-caption="Cozy Bedroom">
+                    <img src="bedroom.jpg" alt="Comfortable bedroom" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Cozy Bedroom</span>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll" data-caption="Spacious Hall">
+                    <img src="Hall1.jpg" alt="Spacious hall" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Spacious Hall</span>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-tall animate-on-scroll" data-caption="Modern Kitchen">
+                    <img src="kitchen.jpg" alt="Modern kitchen" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Modern Kitchen</span>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll" data-caption="Living Area">
+                    <img src="Hall2.jpg" alt="Living area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Living Area</span>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll" data-caption="Clean Bathroom">
+                    <img src="Bathroom1.jpg" alt="Clean bathroom" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Clean Bathroom</span>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-large animate-on-scroll" data-caption="Additional Living Space">
+                    <img src="hall3.jpg" alt="Additional hall space" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Additional Living Space</span>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll" data-caption="Bathroom">
+                    <img src="Bathroom2.jpg" alt="Bathroom" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Modern Bathroom</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lightbox -->
+        <div class="lightbox" id="lightbox">
+            <button class="lightbox-close" id="lightbox-close" aria-label="Close lightbox">&times;</button>
+            <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous image">&#8249;</button>
+            <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next image">&#8250;</button>
+            <div class="lightbox-content">
+                <img src="" alt="" class="lightbox-img" id="lightbox-img">
+                <p class="lightbox-caption" id="lightbox-caption"></p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== PRICING SECTION ========== -->
+    <section class="section pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Best Value</span>
+                <h2 class="section-title">Book Direct & Save More</h2>
+                <p class="section-subtitle">Compare our rates — booking directly always gets you the best deal</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Booking.com -->
+                <div class="pricing-card animate-on-scroll" id="pricing-bookingcom">
+                    <div class="pricing-card-header">
+                        <div class="pricing-platform">
+                            <span class="pricing-platform-icon">🌐</span>
+                            <span class="pricing-platform-name">Booking.com</span>
+                        </div>
+                    </div>
+                    <div class="pricing-card-body">
+                        <div class="pricing-amount">
+                            <span class="pricing-currency">₹</span>
+                            <span class="pricing-value">1,889</span>
+                            <span class="pricing-period">/night</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li>✓ Standard booking</li>
+                            <li>✓ Basic support</li>
+                            <li class="pricing-feature-negative">✗ Platform fees included</li>
+                            <li class="pricing-feature-negative">✗ No direct host contact</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Agoda -->
+                <div class="pricing-card animate-on-scroll" id="pricing-agoda">
+                    <div class="pricing-card-header">
+                        <div class="pricing-platform">
+                            <span class="pricing-platform-icon">🏨</span>
+                            <span class="pricing-platform-name">Agoda</span>
+                        </div>
+                    </div>
+                    <div class="pricing-card-body">
+                        <div class="pricing-amount">
+                            <span class="pricing-currency">₹</span>
+                            <span class="pricing-value">1,889</span>
+                            <span class="pricing-period">/night</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li>✓ Standard booking</li>
+                            <li>✓ Reward points</li>
+                            <li class="pricing-feature-negative">✗ Platform fees included</li>
+                            <li class="pricing-feature-negative">✗ Limited flexibility</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Direct Booking - HIGHLIGHTED -->
+                <div class="pricing-card pricing-card-featured animate-on-scroll" id="pricing-direct">
+                    <div class="pricing-badge">BEST PRICE</div>
+                    <div class="pricing-card-header">
+                        <div class="pricing-platform">
+                            <span class="pricing-platform-icon">🏠</span>
+                            <span class="pricing-platform-name">Book Direct</span>
+                        </div>
+                    </div>
+                    <div class="pricing-card-body">
+                        <div class="pricing-amount-wrapper">
+                            <span class="pricing-original">₹1,889</span>
+                            <div class="pricing-amount pricing-amount-featured">
+                                <span class="pricing-currency">₹</span>
+                                <span class="pricing-value">1,499</span>
+                                <span class="pricing-period">/night</span>
+                            </div>
+                            <span class="pricing-savings">Save ₹390!</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li>✓ <strong>Lowest guaranteed price</strong></li>
+                            <li>✓ <strong>Direct host communication</strong></li>
+                            <li>✓ <strong>Flexible cancellation</strong></li>
+                            <li>✓ <strong>No hidden fees</strong></li>
+                            <li>✓ <strong>Priority room allocation</strong></li>
+                        </ul>
+                        <a href="tel:+919876543210" class="btn-primary pricing-cta" id="book-direct-btn">
+                            Book Direct Now
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- HomeToGo -->
+                <div class="pricing-card animate-on-scroll" id="pricing-hometogo">
+                    <div class="pricing-card-header">
+                        <div class="pricing-platform">
+                            <span class="pricing-platform-icon">🔍</span>
+                            <span class="pricing-platform-name">HomeToGo</span>
+                        </div>
+                    </div>
+                    <div class="pricing-card-body">
+                        <div class="pricing-amount">
+                            <span class="pricing-currency">₹</span>
+                            <span class="pricing-value">1,889</span>
+                            <span class="pricing-period">/night</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li>✓ Aggregated listing</li>
+                            <li>✓ Price comparison</li>
+                            <li class="pricing-feature-negative">✗ Redirects to other sites</li>
+                            <li class="pricing-feature-negative">✗ Potential extra charges</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== REVIEWS / WALL OF LOVE ========== -->
+    <section class="section reviews-section" id="reviews">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Wall of Love</span>
+                <h2 class="section-title">What Our Guests Say</h2>
+                <p class="section-subtitle">Real reviews from real families who stayed with us</p>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card animate-on-scroll" id="review-1">
+                    <div class="review-quote">❝</div>
+                    <div class="review-stars">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="review-text">Comfortable and Safe Stay for Families. The rooms were spacious, well-maintained, and the neighborhood is very peaceful. We felt completely at home during our Tirupati pilgrimage.</p>
+                    <div class="review-author">
+                        <div class="review-avatar">VR</div>
+                        <div class="review-author-info">
+                            <strong>Vikender Reddy</strong>
+                            <span>Family Trip • Google Review</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card review-card-featured animate-on-scroll" id="review-2">
+                    <div class="review-quote">❝</div>
+                    <div class="review-stars">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="review-text">Rooms are amazing. Well maintained… Host is super adjusting. Special mention to <strong>Krishnaprasad</strong>. He made our stay truly memorable. Will definitely come back again!</p>
+                    <div class="review-author">
+                        <div class="review-avatar">PM</div>
+                        <div class="review-author-info">
+                            <strong>Piyush Mohta</strong>
+                            <span>Business Trip • Google Review</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card animate-on-scroll" id="review-3">
+                    <div class="review-quote">❝</div>
+                    <div class="review-stars">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="review-text">Too good. Their hospitality, service, and helping is so good. Brand new homestay! Everything was sparkling clean and fresh. Highly recommend for anyone visiting Tirupati.</p>
+                    <div class="review-author">
+                        <div class="review-avatar">HN</div>
+                        <div class="review-author-info">
+                            <strong>Harsha Nns</strong>
+                            <span>Pilgrim Visit • Google Review</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card animate-on-scroll" id="review-4">
+                    <div class="review-quote">❝</div>
+                    <div class="review-stars">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="review-text">Best value for money in Tirupati! The homestay is brand new, the AC works perfectly, and the kitchen access is a huge plus for families. The location near the bus stand makes everything convenient.</p>
+                    <div class="review-author">
+                        <div class="review-avatar">SK</div>
+                        <div class="review-author-info">
+                            <strong>Suresh Kumar</strong>
+                            <span>Family Trip • Google Review</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card animate-on-scroll" id="review-5">
+                    <div class="review-quote">❝</div>
+                    <div class="review-stars">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="review-text">Clean, safe, and the host is truly wonderful. Krishnaprasad went above and beyond to help us with temple visit arrangements. The rooms are exactly as shown in photos — no surprises!</p>
+                    <div class="review-author">
+                        <div class="review-avatar">RP</div>
+                        <div class="review-author-info">
+                            <strong>Rajesh Patel</strong>
+                            <span>Family Pilgrimage • Google Review</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card animate-on-scroll" id="review-6">
+                    <div class="review-quote">❝</div>
+                    <div class="review-stars">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>☆</span>
+                    </div>
+                    <p class="review-text">Great homestay for temple visitors. The rooms are clean and well-furnished. Location is good — close to the bus stand and easy to get autos to Tirumala. Will recommend to friends and family.</p>
+                    <div class="review-author">
+                        <div class="review-avatar">AM</div>
+                        <div class="review-author-info">
+                            <strong>Anita Menon</strong>
+                            <span>Solo Trip • Google Review</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reviews-cta animate-on-scroll">
+                <a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer" class="btn-secondary" id="view-all-reviews-btn">
+                    View All 31+ Reviews on Google
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== LOCATION SECTION ========== -->
+    <section class="section location-section" id="location">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Find Us</span>
+                <h2 class="section-title">Our Location</h2>
+                <p class="section-subtitle">Conveniently located near major landmarks in Tirupati</p>
+            </div>
+
+            <div class="location-grid">
+                <div class="location-map animate-on-scroll">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3877.5!2d79.4192!3d13.6288!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDM3JzQzLjciTiA3OcKwMjUnMDkuMSJF!5e0!3m2!1sen!2sin!4v1"
+                        width="100%" 
+                        height="100%" 
+                        style="border:0; border-radius: 16px;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Sree Vishnu Homestay Location">
+                    </iframe>
+                </div>
+
+                <div class="location-info animate-on-scroll">
+                    <div class="location-address-card">
+                        <div class="location-icon-big">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <h3>Sree Vishnu Homestay</h3>
+                        <p class="location-full-address">Ravindra Nagar, Bus Stand,<br>Kothapalli, Tirupati,<br>Andhra Pradesh – 517501</p>
+                    </div>
+
+                    <div class="location-landmarks">
+                        <h4>Nearby Landmarks</h4>
+                        <ul class="landmarks-list">
+                            <li>
+                                <span class="landmark-icon">🚌</span>
+                                <div>
+                                    <strong>Tirupati Bus Stand</strong>
+                                    <span>5 min drive</span>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="landmark-icon">🏪</span>
+                                <div>
+                                    <strong>SRS Residency</strong>
+                                    <span>Walking distance</span>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="landmark-icon">🏍️</span>
+                                <div>
+                                    <strong>Hero Honda Showroom</strong>
+                                    <span>Nearby landmark</span>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="landmark-icon">🛕</span>
+                                <div>
+                                    <strong>Tirumala Temple</strong>
+                                    <span>30 min by bus</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <a href="https://www.google.com/maps/dir/?api=1&destination=13.6288,79.4192" 
+                       target="_blank" 
+                       rel="noopener noreferrer" 
+                       class="btn-primary location-cta" 
+                       id="get-directions-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                        Get Directions
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== CTA BANNER ========== -->
+    <section class="cta-banner" id="cta-banner">
+        <div class="container cta-banner-inner">
+            <div class="cta-banner-content animate-on-scroll">
+                <h2>Ready for a Peaceful Stay in Tirupati?</h2>
+                <p>Book directly and get the best rate. No middlemen, no hidden fees.</p>
+            </div>
+            <div class="cta-banner-actions animate-on-scroll">
+                <a href="tel:+919876543210" class="btn-primary btn-large" id="cta-call-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    Call Now
+                </a>
+                <a href="https://wa.me/919876543210?text=Hi!%20I%27d%20like%20to%20book%20a%20room%20at%20Sree%20Vishnu%20Homestay" 
+                   target="_blank" 
+                   rel="noopener noreferrer" 
+                   class="btn-whatsapp btn-large" 
+                   id="cta-whatsapp-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🏠</span>
+                        <div class="logo-text">
+                            <span class="logo-name">Sree Vishnu</span>
+                            <span class="logo-sub">HOMESTAY</span>
+                        </div>
+                    </div>
+                    <p class="footer-tagline">Your peaceful home away from home in the holy city of Tirupati. Experience warmth, comfort, and genuine hospitality.</p>
+                    <div class="footer-rating">
+                        <span class="footer-stars">★★★★★</span>
+                        <span>4.9/5 on Google (31+ Reviews)</span>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#amenities">Amenities</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#location">Location</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Ravindra Nagar, Bus Stand,<br>Kothapalli, Tirupati – 517501</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <a href="tel:+919876543210">+91 98765 43210</a>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <a href="mailto:sreevishnu@homestay.com">sreevishnu@homestay.com</a>
+                        </li>
+                    </ul>
+
+                    <div class="footer-action-btns">
+                        <a href="tel:+919876543210" class="btn-call" id="footer-call-btn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            Call Owner
+                        </a>
+                        <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="btn-whatsapp-footer" id="footer-whatsapp-btn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                            WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sree Vishnu Homestay, Tirupati. All rights reserved.</p>
+                <p class="footer-made">Made with ❤️ for your comfortable stay</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919876543210?text=Hi!%20I%27d%20like%20to%20inquire%20about%20room%20availability%20at%20Sree%20Vishnu%20Homestay" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       class="floating-whatsapp" 
+       id="floating-whatsapp"
+       aria-label="Chat on WhatsApp">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
